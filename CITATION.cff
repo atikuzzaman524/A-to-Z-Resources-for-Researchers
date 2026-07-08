@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: A to Z Resources for Researchers
+message: If this repository helps your research workflow, please cite it.
+type: software
+authors:
+  - name: atikuzzaman524
+repository-code: https://github.com/atikuzzaman524/A-to-Z-Resources-for-Researchers
+license: MIT
+version: 1.0.0
+date-released: 2026-07-08
+keywords:
+  - research
+  - researcher-resources
+  - phd
+  - academic-writing
+  - open-science
+  - reproducibility
+  - literature-review
+  - data-analysis
