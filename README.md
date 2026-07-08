@@ -151,9 +151,11 @@ Please avoid:
 
 ---
 
-## Citation
+## Citation and Support
 
 If this repository helps your research workflow, please cite it using the metadata in [CITATION.cff](CITATION.cff).
+
+If this repository has been helpful, please consider giving it a ⭐ on GitHub. Your support helps more people discover these resources!
 
 ---
 
